@@ -1,0 +1,20 @@
+# GitLab Configuration
+gitlab_url = "https://gitlab.example.com"
+gitlab_token = "your-personal-access-token-here"
+project_id = "group/project"
+
+# CODEOWNERS File
+codeowners_file = "./CODEOWNERS"
+
+# Merge Request Filters
+mr_state = "opened"
+# mr_labels = ["needs-review", "ready"]
+
+# Execution Options
+dry_run = false
+concurrency = 5
+cache_expiration = 3600
+
+# Logging
+log_level = "info"
+output_format = "text"

@@ -1,0 +1,22 @@
+# Default owner for everything
+* johndoe-john@example.com
+
+# Frontend code
+/frontend/** janedoe-jane@example.com bobsmith-bob@example.com
+
+# Backend API
+/backend/api/** alicejohnson-alice@example.com
+
+# Database migrations
+/backend/migrations/** alicejohnson-alice@example.com dbadmin-admin@example.com
+
+# Documentation
+/docs/** techwriter-writer@example.com
+
+# CI/CD configuration
+/.gitlab-ci.yml devops-ops@example.com
+/docker/** devops-ops@example.com
+
+# Configuration files in root
+/*.toml johndoe-john@example.com
+/*.json johndoe-john@example.com

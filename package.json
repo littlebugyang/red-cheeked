@@ -1,0 +1,49 @@
+{
+  "name": "codeowners-auto-assign",
+  "version": "1.0.0",
+  "description": "Automatically assign reviewers to GitLab merge requests based on CODEOWNERS file",
+  "main": "dist/index.js",
+  "bin": {
+    "codeowners-assign": "dist/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "gitlab",
+    "codeowners",
+    "reviewer",
+    "merge-request",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@gitbeaker/rest": "^40.2.0",
+    "@iarna/toml": "^2.2.5",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.1",
+    "minimatch": "^9.0.3",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
